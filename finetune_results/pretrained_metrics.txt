@@ -1,0 +1,11 @@
+============================================================
+Pretrained Model - Evaluation Metrics
+============================================================
+Accuracy:           0.8029 (80.29%)
+Precision (macro):  0.8053
+Precision (weighted): 0.8053
+Recall (macro):     0.8029
+Recall (weighted):  0.8029
+F1-Score (macro):   0.8036
+F1-Score (weighted): 0.8036
+============================================================

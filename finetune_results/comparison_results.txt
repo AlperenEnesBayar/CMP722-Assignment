@@ -1,0 +1,13 @@
+================================================================================
+MODEL COMPARISON
+================================================================================
+
+Baseline Model (ResNet34 from scratch):
+  Test Accuracy: 0.6495 (64.95%)
+  F1-Score (macro): 0.6458
+
+Pretrained Model (SimCLR + fine-tune):
+  Test Accuracy: 0.8029 (80.29%)
+  F1-Score (macro): 0.8036
+
+Improvement: +23.61%
